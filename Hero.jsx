@@ -253,7 +253,7 @@ const Hero = () => {
               alt="Hero section background"
               className='vector1'
               fill
-              alt='vector'
+      
               priority
             />
           </div>
